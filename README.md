@@ -14,9 +14,9 @@
 
 ## About
 
-Master’s candidate with experience in growth, product, e-commerce and client operations. I’m interested in turning user insight and data into clearer workflows and better experiences. Beyond work, I build small digital projects around the things I enjoy—from live music to K-pop culture.
+Master’s candidate with experience in growth, product, marketing, and e-commerce operations. I’m interested in turning user insight and data into clearer workflows and better experiences. Beyond work, I build small digital projects around the things I enjoy—from live music to K-pop culture.
 
-> 关注增长、产品、电商与客户运营，也把演唱会与 K-pop 文化等生活热爱，做成可被记录、分享和持续迭代的数字项目。
+> 关注增长、产品、营销与电商运营，也把演唱会与 K-pop 文化等生活热爱，做成可被记录、分享和持续迭代的数字项目。
 
 ## Selected Projects
 
