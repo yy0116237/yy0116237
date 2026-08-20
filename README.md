@@ -22,7 +22,7 @@ Master’s candidate with experience in growth, product, marketing, and e-commer
 
 ### 01 · [Yuni Portfolio](https://github.com/yy0116237/yuni-portfolio)
 
-**Bilingual personal portfolio** — a visual introduction to my experience, projects and ways of thinking, built around a warm journal-and-archive visual language.
+**Personal portfolio** — a visual introduction to my experience, projects and ways of thinking, built around a warm journal-and-archive visual language.
 
 [Visit the website →](https://yy0116237.github.io/yuni-portfolio/)
 
