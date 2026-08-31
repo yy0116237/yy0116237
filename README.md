@@ -48,7 +48,7 @@ Master’s candidate with experience in growth, product, marketing, and e-commer
 
 **A reusable e-commerce growth intelligence framework** that turns unfamiliar customer, transaction and behavioural data into auditable insights, actionable operating strategies and measurable validation plans.
 
-*从数据审计出发，将电商数据转化为用户洞察、运营决策与可验证的增长方案。*
+*将电商数据转化为用户洞察、运营决策与可验证的增长方案。*
 
 ## What I Care About
 
