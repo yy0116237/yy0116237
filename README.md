@@ -44,6 +44,12 @@ Master’s candidate with experience in growth, product, marketing, and e-commer
 
 *将店铺订单数据转化为可阅读、可复用的经营洞察。*
 
+### 05 · [E-commerce Growth Analytics](https://github.com/yy0116237/ecommerce-growth-analytics)
+
+**A reusable e-commerce growth intelligence framework** that turns unfamiliar customer, transaction and behavioural data into auditable insights, actionable operating strategies and measurable validation plans.
+
+*从数据审计出发，将电商数据转化为用户洞察、运营决策与可验证的增长方案。*
+
 ## What I Care About
 
 - **Useful systems** — turning repetitive or fragmented work into clearer, lighter workflows.
